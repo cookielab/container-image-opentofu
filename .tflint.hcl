@@ -1,6 +1,7 @@
 plugin "terraform" {
   enabled = true
-  version = "0.12.0" # https://github.com/terraform-linters/tflint-ruleset-terraform/releases
+  # https://github.com/terraform-linters/tflint-ruleset-terraform/releases
+  version = "0.17.0"
   source  = "github.com/terraform-linters/tflint-ruleset-terraform"
 }
 
@@ -90,7 +91,8 @@ rule "terraform_workspace_remote" {
 # https://github.com/terraform-linters/tflint-ruleset-aws/blob/master/docs/configuration.md
 plugin "aws" {
   enabled = true
-  version = "0.39.0" # https://github.com/terraform-linters/tflint-ruleset-aws/releases
+  # https://github.com/terraform-linters/tflint-ruleset-aws/releases
+  version = "0.50.0"
   source  = "github.com/terraform-linters/tflint-ruleset-aws"
 
   deep_check = true
